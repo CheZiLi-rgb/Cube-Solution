@@ -2,7 +2,6 @@ import cv2
 import numpy as np
 import time
 import serial #导入模块
-import time
 import os
 import kociemba
 
